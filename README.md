@@ -1,9 +1,21 @@
-# Hi, I'm Ebrahim Hosseini
+# Hi, I'm Ebrahim Hosseini 👋
 
-Machine learning and deep learning programmer. I build end-to-end ML projects —
-from implementing algorithms from scratch to leakage-free evaluation — and I
-care about honest metrics: every project here reports a baseline, uses
-stratified splits, and fits preprocessing on training data only.
+**Machine Learning / Deep Learning Programmer** — building end-to-end ML
+projects, from implementing algorithms from scratch to leakage-free
+evaluation.
+
+- 🔭 Focused on honest metrics: every project reports a baseline, uses
+  stratified splits, and fits preprocessing on training data only
+- 💼 Open to ML / DL projects and roles
+- 📫 Contact: [GitHub](https://github.com/Federal866)
+
+## Portfolio at a glance
+
+| Content | Included |
+| --- | --- |
+| Published project repositories | 21 |
+| Featured (pinned) projects | 6 |
+| Areas | ML · Deep Learning · Computer Vision · NLP · Clustering · Bandits · Association rules |
 
 ## Featured projects
 
@@ -42,6 +54,7 @@ stratified splits, and fits preprocessing on training data only.
 [YOLO object detection](https://github.com/Federal866/yolo-object-detection) ·
 [Python expense manager](https://github.com/Federal866/python-expense-manager)
 
-## Tools
+## Tech stack
 
-Python · NumPy · pandas · scikit-learn · XGBoost · TensorFlow/Keras · YOLOv8 · Matplotlib · Seaborn
+`Python` `NumPy` `pandas` `scikit-learn` `XGBoost` `TensorFlow/Keras`
+`YOLOv8` `Matplotlib` `Seaborn` `Git/GitHub` `Jupyter`
