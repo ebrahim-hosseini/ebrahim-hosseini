@@ -35,8 +35,13 @@ stratified splits, and fits preprocessing on training data only.
 [Titanic analysis](https://github.com/Federal866/titanic-data-analysis) ·
 [Water quality prediction](https://github.com/Federal866/water-quality-prediction) ·
 [Gradient descent from scratch](https://github.com/Federal866/gradient-descent-from-scratch) ·
-[ML practice exercises](https://github.com/Federal866/ml-practice-exercises)
+[ML practice exercises](https://github.com/Federal866/ml-practice-exercises) ·
+[XGBoost tabular classification](https://github.com/Federal866/xgboost-tabular-classification) ·
+[K-Means customer segmentation](https://github.com/Federal866/kmeans-customer-segmentation) ·
+[Leakage-free data preprocessing pipeline](https://github.com/Federal866/data-preprocessing-pipeline) ·
+[YOLO object detection](https://github.com/Federal866/yolo-object-detection) ·
+[Python expense manager](https://github.com/Federal866/python-expense-manager)
 
 ## Tools
 
-Python · NumPy · pandas · scikit-learn · TensorFlow/Keras · Matplotlib · Seaborn
+Python · NumPy · pandas · scikit-learn · XGBoost · TensorFlow/Keras · YOLOv8 · Matplotlib · Seaborn
