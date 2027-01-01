@@ -7,6 +7,7 @@
 - 🛠️ Also building real-world applications with **Next.js, Flutter, and PostgreSQL**
 - 💼 Open to ML / DL projects and roles
 - 📫 Contact: [ebi108059@gmail.com](mailto:ebi108059@gmail.com)
+- 💼 LinkedIn: [linkedin.com/in/ebrahim-hosseini-ml](https://www.linkedin.com/in/ebrahim-hosseini-ml/)
 
 ## Featured projects
 
