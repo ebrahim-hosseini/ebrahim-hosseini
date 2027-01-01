@@ -42,4 +42,4 @@
 
 **ML / DL:** Python · NumPy · pandas · scikit-learn · XGBoost · TensorFlow/Keras · YOLOv8 · Matplotlib · Seaborn · Jupyter
 
-**App development:** Next.js · Flutter · PostgreSQL · Git/GitHub
+**App & web development:** Next.js · Flutter · PostgreSQL · HTML · CSS · JavaScript · Git/GitHub
