@@ -1,40 +1,22 @@
 # Hi, I'm Ebrahim Hosseini 👋
 
-**Machine Learning / Deep Learning Programmer** — building end-to-end ML
-projects, from implementing algorithms from scratch to leakage-free
-evaluation.
+**Machine Learning / Deep Learning programmer** building end-to-end ML projects — from implementing algorithms from scratch to leakage-free evaluation with honest metrics.
 
-- 🔭 Focused on honest metrics: every project reports a baseline, uses
-  stratified splits, and fits preprocessing on training data only
+- 🔭 Every project reports a **baseline**, uses **stratified splits**, and fits preprocessing on **training data only**
+- 🧪 Interests: deep learning, computer vision, NLP, clustering, bandits, and association-rule mining
+- 🛠️ Also building real-world applications with **Next.js, Flutter, and PostgreSQL**
 - 💼 Open to ML / DL projects and roles
-- 📫 Contact: [GitHub](https://github.com/Federal866)
-
-## Portfolio at a glance
-
-| Content | Included |
-| --- | --- |
-| Published project repositories | 21 |
-| Featured (pinned) projects | 6 |
-| Areas | ML · Deep Learning · Computer Vision · NLP · Clustering · Bandits · Association rules |
 
 ## Featured projects
 
-- **[Market Basket Mining from Scratch](https://github.com/Federal866/market-basket-mining)** — Apriori (binary and sales-weighted)
-  and ECLAT implemented without mining libraries, with association rules
-  ranked by lift and expected business value.
-- **[Multi-Armed Bandits from Scratch](https://github.com/Federal866/multi-armed-bandits)** — UCB1 and Thompson Sampling evaluated
-  by chronological replay on logged data, including sliding-window and
-  discounted variants for non-stationary rewards.
-- **[Adult Income Analysis](https://github.com/Federal866/adult-income-analysis)** — EDA and income classification on 32K census
-  records; Logistic Regression reaches 84.6% accuracy against a 76% baseline.
-- **[Gender Classification CNN](https://github.com/Federal866/gender-classification-cnn)** — convolutional neural network with
-  augmentation, trained on 45K face images; 96.4% validation accuracy
-  (F1 0.963) on 11,649 held-out images.
-- **[Used Car Price Prediction](https://github.com/Federal866/used-car-price-prediction)** — log-price regression with original-scale
-  evaluation (R² 0.89) and leakage-free cross-validation.
-- **[Customer Churn Prediction with ANN](https://github.com/Federal866/customer-churn-ann)** — Keras neural network (85.8% test
-  accuracy, ROC-AUC 0.858) with a decision-threshold analysis for imbalanced
-  churn data.
+| Project | What it shows | Result |
+| --- | --- | --- |
+| [Gender Classification CNN](https://github.com/Federal866/gender-classification-cnn) | CNN with augmentation on 45K face images | **96.4%** validation accuracy (F1 0.963) on 11,649 held-out images |
+| [Customer Churn Prediction with ANN](https://github.com/Federal866/customer-churn-ann) | Keras neural network with decision-threshold analysis for imbalanced data | **85.8%** accuracy, ROC-AUC **0.858** vs. 79.7% majority baseline |
+| [Adult Income Analysis](https://github.com/Federal866/adult-income-analysis) | EDA and income classification on 32K census records | Logistic Regression **84.6%** accuracy vs. 76% baseline |
+| [Used Car Price Prediction](https://github.com/Federal866/used-car-price-prediction) | Log-price regression with original-scale evaluation and leakage-free cross-validation | **R² 0.89** on the original price scale |
+| [Market Basket Mining from Scratch](https://github.com/Federal866/market-basket-mining) | Apriori (binary and sales-weighted) and ECLAT without mining libraries | Rules ranked by lift and expected business value |
+| [Multi-Armed Bandits from Scratch](https://github.com/Federal866/multi-armed-bandits) | UCB1 and Thompson Sampling with chronological replay, incl. non-stationary variants | Honest replay evaluation on logged data |
 
 ## More projects
 
@@ -56,5 +38,6 @@ evaluation.
 
 ## Tech stack
 
-`Python` `NumPy` `pandas` `scikit-learn` `XGBoost` `TensorFlow/Keras`
-`YOLOv8` `Matplotlib` `Seaborn` `Git/GitHub` `Jupyter`
+**ML / DL:** Python · NumPy · pandas · scikit-learn · XGBoost · TensorFlow/Keras · YOLOv8 · Matplotlib · Seaborn · Jupyter
+
+**App development:** Next.js · Flutter · PostgreSQL · Git/GitHub
