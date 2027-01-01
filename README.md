@@ -6,6 +6,7 @@
 - 🧪 Interests: deep learning, computer vision, NLP, clustering, bandits, and association-rule mining
 - 🛠️ Also building real-world applications with **Next.js, Flutter, and PostgreSQL**
 - 💼 Open to ML / DL projects and roles
+- 📫 Contact: [ebi108059@gmail.com](mailto:ebi108059@gmail.com)
 
 ## Featured projects
 
